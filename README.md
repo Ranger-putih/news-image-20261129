@@ -17,8 +17,8 @@ and a verification badge (OFFICIAL, CONFIRMED, REPORTED or CLAIM) naming its
 source.
 
 Coverage by region, as printed in the region bar: North America 9, Latin
-America 6, Europe 18, Middle East 6, North Africa 0, Sub-Saharan Africa 1,
-South Asia 4, East Asia 1, Oceania 2, Global 3 — 50 stories in all.
+America 6, Europe 17, Middle East 6, North Africa 0, Sub-Saharan Africa 1,
+South Asia 4, East Asia 2, Oceania 2, Global 3 — 50 stories in all.
 
 - **Spain votes in a snap election** — polls open 09:00–20:00 CET;
   38.7 million voters choose 350 MPs, with the PP ahead in the polls.
@@ -28,12 +28,13 @@ South Asia 4, East Asia 1, Oceania 2, Global 3 — 50 stories in all.
   Britain into the Bologna final, a rematch of last year's decider.
 - **Gukesh–Sindarov: Game 5 today, 2–2** — four draws in a row; the world
   title is level and Sindarov has White in Game 5.
-- **Brazilians duped into fighting for Russia** — men lured by high
-  salaries were duped into fighting for Russia, a NYT investigation finds.
-- **Ukraine's deep strikes grow in scale** — Kyiv's deep strikes inside
-  Russia grow in scale and scope, the NYT reports.
-- **Far-right vigilantes inflame France's unrest** — vigilantes posing as
-  guards inflame France's unrest, officials say.
+- **Sebit rocket test flight due today** — South Korea's Innospace retries
+  its Sebit suborbital rocket from Brazil's Alcântara centre at 14:30
+  local time.
+- **Eurostar cancels trains after fatal strike** — London–Brussels services
+  axed today after a train struck a person in Belgium on Saturday evening.
+- **Manila challenges Chinese survey ship** — the coast guard accuses China
+  of illegal marine research in its EEZ off Ilocos Norte.
 - **Qatar GP today: Russell on pole** — the penultimate race runs at
   Lusail at 16:00 UTC; champion Antonelli starts second.
 - **Sunday: derby, then Arsenal v City** — Everton host Liverpool at noon;
@@ -77,10 +78,20 @@ Fresh kit, `makefun check --worktree`: competition_open, snapshot,
 license_osi and entrypoint all pass. `transcripts_present` fails only
 because no transcript bundle was supplied yet — bundling happens at submit
 time. `main.ts` run twice writes byte-identical output
-(sha256 `b3950fb0724ec2939d3abef90a108a0c59179c4346784a35133a83172b17927f`).
-`entry.png` is 1024×1024, 173,742 bytes, under the 1 MiB limit.
+(sha256 `fcb0124ded3631b445466ef8eb3977bb4bef06b7485163b107d5b7bec31ab721`).
+`entry.png` is 1024×1024, 173,480 bytes, under the 1 MiB limit.
+
+Panels 5–7 were refreshed on 29 November ~18:30 WIB (see the refresh note in
+the entry workspace's `spec.md`): three NYT panels whose own datelines read
+26–28 November were swapped for stories strictly of 29 November — the Sebit
+rocket test flight from Alcântara (DongA Science), Sunday's Eurostar
+cancellations (Eurostar's own timetable), and the Philippines challenging a
+Chinese survey vessel (Reuters). One panel moved region (Europe → East
+Asia), so Europe is now 17 stories and East Asia 2; all other counts are
+unchanged.
 
 ## Sources
 
-Reuters, AFP, AP, NYT, F1, Premier League, NFL, NDTV, BBC, UN, Chess.com.
+Reuters, AFP, AP, NYT, F1, Premier League, NFL, NDTV, BBC, UN, Chess.com,
+DongA Science, Eurostar.
 Every drawing original.
